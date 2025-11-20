@@ -21,7 +21,7 @@ app.use(express.json());
 connectDB(process.env.MONGO_URI);
 
 app.get("/", (req,res) => {
-  res.json("server running")
+  res.json("server running ------------------->")
 })
 
 
